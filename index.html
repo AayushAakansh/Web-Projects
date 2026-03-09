@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marks Calculator</title>
+    <!-- Importing Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="calculator-container glass-panel">
+        <h1 class="title">Marks Calculator</h1>
+        
+        <form id="marks-form">
+            <!-- English -->
+            <div class="subject-group">
+                <h2>English</h2>
+                <div class="sub-subjects">
+                    <div class="input-card">
+                        <h3>Literature</h3>
+                        <div class="input-group">
+                            <label>Out of 20</label>
+                            <input type="number" id="eng-lit-20" min="0" max="20" placeholder="0">
+                        </div>
+                        <div class="input-group">
+                            <label>Out of 80</label>
+                            <input type="number" id="eng-lit-80" min="0" max="80" placeholder="0">
+                        </div>
+                    </div>
+                    <div class="input-card">
+                        <h3>Language</h3>
+                        <div class="input-group">
+                            <label>Out of 20</label>
+                            <input type="number" id="eng-lang-20" min="0" max="20" placeholder="0">
+                        </div>
+                        <div class="input-group">
+                            <label>Out of 80</label>
+                            <input type="number" id="eng-lang-80" min="0" max="80" placeholder="0">
+                        </div>
+                    </div>
+                </div>
+                <div class="subject-total" id="eng-total">Average: 0 / 100</div>
+            </div>
+
+            <!-- Mathematics -->
+            <div class="subject-group">
+                <h2>Mathematics</h2>
+                <div class="input-card single-card">
+                    <div class="input-group">
+                        <label>Out of 20</label>
+                        <input type="number" id="math-20" min="0" max="20" placeholder="0">
+                    </div>
+                    <div class="input-group">
+                        <label>Out of 80</label>
+                        <input type="number" id="math-80" min="0" max="80" placeholder="0">
+                    </div>
+                </div>
+                <div class="subject-total" id="math-total">Total: 0 / 100</div>
+            </div>
+
+            <!-- Science -->
+            <div class="subject-group">
+                <h2>Science</h2>
+                <div class="sub-subjects tri-grid">
+                    <div class="input-card">
+                        <h3>Physics</h3>
+                        <div class="input-group">
+                            <label>Out of 20</label>
+                            <input type="number" id="phy-20" min="0" max="20" placeholder="0">
+                        </div>
+                        <div class="input-group">
+                            <label>Out of 80</label>
+                            <input type="number" id="phy-80" min="0" max="80" placeholder="0">
+                        </div>
+                    </div>
+                    <div class="input-card">
+                        <h3>Chemistry</h3>
+                        <div class="input-group">
+                            <label>Out of 20</label>
+                            <input type="number" id="chem-20" min="0" max="20" placeholder="0">
+                        </div>
+                        <div class="input-group">
+                            <label>Out of 80</label>
+                            <input type="number" id="chem-80" min="0" max="80" placeholder="0">
+                        </div>
+                    </div>
+                    <div class="input-card">
+                        <h3>Biology</h3>
+                        <div class="input-group">
+                            <label>Out of 20</label>
+                            <input type="number" id="bio-20" min="0" max="20" placeholder="0">
+                        </div>
+                        <div class="input-group">
+                            <label>Out of 80</label>
+                            <input type="number" id="bio-80" min="0" max="80" placeholder="0">
+                        </div>
+                    </div>
+                </div>
+                <div class="subject-total" id="sci-total">Average: 0 / 100</div>
+            </div>
+
+            <!-- Hindi -->
+            <div class="subject-group">
+                <h2>Hindi</h2>
+                <div class="input-card single-card">
+                    <div class="input-group">
+                        <label>Out of 20</label>
+                        <input type="number" id="hin-20" min="0" max="20" placeholder="0">
+                    </div>
+                    <div class="input-group">
+                        <label>Out of 80</label>
+                        <input type="number" id="hin-80" min="0" max="80" placeholder="0">
+                    </div>
+                </div>
+                <div class="subject-total" id="hin-total">Total: 0 / 100</div>
+            </div>
+
+            <!-- Social Science -->
+            <div class="subject-group">
+                <h2>Social Science</h2>
+                <div class="sub-subjects">
+                    <div class="input-card">
+                        <h3>History</h3>
+                        <div class="input-group">
+                            <label>Out of 20</label>
+                            <input type="number" id="hist-20" min="0" max="20" placeholder="0">
+                        </div>
+                        <div class="input-group">
+                            <label>Out of 80</label>
+                            <input type="number" id="hist-80" min="0" max="80" placeholder="0">
+                        </div>
+                    </div>
+                    <div class="input-card">
+                        <h3>Geography</h3>
+                        <div class="input-group">
+                            <label>Out of 20</label>
+                            <input type="number" id="geo-20" min="0" max="20" placeholder="0">
+                        </div>
+                        <div class="input-group">
+                            <label>Out of 80</label>
+                            <input type="number" id="geo-80" min="0" max="80" placeholder="0">
+                        </div>
+                    </div>
+                </div>
+                <div class="subject-total" id="sst-total">Average: 0 / 100</div>
+            </div>
+
+            <!-- Computer -->
+            <div class="subject-group">
+                <h2>Computer</h2>
+                <div class="input-card single-card">
+                    <div class="input-group">
+                        <label>Out of 20</label>
+                        <input type="number" id="comp-20" min="0" max="20" placeholder="0">
+                    </div>
+                    <div class="input-group">
+                        <label>Out of 80</label>
+                        <input type="number" id="comp-80" min="0" max="80" placeholder="0">
+                    </div>
+                </div>
+                <div class="subject-total" id="comp-total">Total: 0 / 100</div>
+            </div>
+
+            <!-- Marathi -->
+            <div class="subject-group">
+                <h2>Marathi</h2>
+                <div class="input-card single-card">
+                    <div class="input-group">
+                        <label>Out of 20</label>
+                        <input type="number" id="mar-20" min="0" max="20" placeholder="0">
+                    </div>
+                    <div class="input-group">
+                        <label>Out of 80</label>
+                        <input type="number" id="mar-80" min="0" max="80" placeholder="0">
+                    </div>
+                </div>
+                <div class="subject-total" id="mar-total">Total: 0 / 100</div>
+            </div>
+            
+            <button type="button" id="calculate-btn">Calculate Grand Total</button>
+        </form>
+
+        <div id="results" class="results-container hidden">
+            <div class="result-item">
+                <h3>Grand Total</h3>
+                <p id="total-marks">0 <span class="denominator">/ 700</span></p>
+            </div>
+            <div class="result-item">
+                <h3>Overall Percentage</h3>
+                <p id="percentage" class="percentage-glow">0%</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
